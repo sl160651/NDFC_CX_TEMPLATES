@@ -62,11 +62,11 @@ snmp-server host $$IP$$ traps version $$VER$$ $$CS$$ udp-port $$UDP_PORT$$
 }
 
 if ($$SRC_INTF$$ != "") {
-snmp-server host $$IP$$ source-interface $$SRC_INTF$$ udp-port $$UDP_PORT$$
+snmp-server host $$IP$$ source-interface $$SRC_INTF$$
 }
 
 if ($$VRF$$ != "") {
-snmp-server host $$IP$$ use-vrf $$VRF$$ udp-port $$UDP_PORT$$
+snmp-server host $$IP$$ use-vrf $$VRF$$
 }
 
 ##
